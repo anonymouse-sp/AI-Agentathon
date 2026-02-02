@@ -1,0 +1,23 @@
+# Required Python packages for AIAG 02 - Phone & WhatsApp Validation API
+
+# Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# HTTP Requests
+requests==2.31.0
+
+# Twilio SDK for WhatsApp API
+twilio==8.11.0
+
+# WSGI Server for Production
+gunicorn==21.2.0
+
+# Optional: For better JSON handling
+simplejson==3.19.2
+
+# Optional: For API documentation
+flask-cors==4.0.0
